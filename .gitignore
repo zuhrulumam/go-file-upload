@@ -1,0 +1,55 @@
+# .gitignore
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool, specifically when used with LiteIDE
+*.out
+
+# Dependency directories (remove the comment below to include it)
+# vendor/
+
+# Go workspace file
+go.work
+
+# Build directory
+bin/
+tmp/
+
+# Upload directory (optional, comment out if you want to track uploads)
+uploads/
+
+# Swagger generated docs (regenerated automatically)
+docs/
+
+# Air
+.air.toml.bak
+build-errors.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage.out
+coverage.html
+
+# Environment files
+.env
+.env.local
+
+# Log files
+*.log
